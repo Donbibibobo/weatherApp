@@ -82,12 +82,17 @@ This project was developed as part of a technical assignment to demonstrate unde
 ### Before (Single Module)
 - All code in one `app` module
 - Dagger/Hilt for DI
+- Basic current day weather only
 
 ### After (Multi-Module)
 - Separated into `app` + `feature:weather` + `core:common`
 - Koin for DI (simpler configuration)
 - Clear separation of concerns
 - Feature isolation for better scalability
+- **Added:** Weekly Forecast (7-day weather display)
+- **Added:** City Selection Dropdown (5 cities + current location)
+- **Added:** Dynamic Location Support
+- **Added:** Scrollable layout for better UX
 
 ## 🙏 Acknowledgments
 
